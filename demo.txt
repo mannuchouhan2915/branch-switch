@@ -6,3 +6,109 @@ this
 is 
 manshvee
 chouhan
+
+
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch> cd f1
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git init
+Initialized empty Git repository in C:/Users/DEEPU/OneDrive/Desktop/branch switch/f1/.git/
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git add .
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git commit -m "add f1 "
+[master (root-commit) 172fb87] add f1
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 demo.txt
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git remote add origin https://github.com/mannuchouhan2915/branch-switch.git
+>> git branch -M main
+>> git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 206 bytes | 206.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/mannuchouhan2915/branch-switch.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+* main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch b1
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+  b1
+* main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git checkout b1
+Switched to branch 'b1'
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git status
+On branch b1
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   demo.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git add .
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git commit -m "add line in demo 1-4"
+[b1 3d6526c] add line in demo 1-4
+ 1 file changed, 3 insertions(+)
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git push
+fatal: The current branch b1 has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin b1
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git push --set-upstream origin b1
+fatal: unable to access 'https://github.com/mannuchouhan2915/branch-switch.git/': Could not resolve host: github.com
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+* b1
+  main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+  b1
+* main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git add .
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git commit -m "add my intro from 1 - 5"
+[main f9757f3] add my intro from 1 - 5
+ 1 file changed, 5 insertions(+)
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git push
+fatal: unable to access 'https://github.com/mannuchouhan2915/branch-switch.git/': Could not resolve host: github.com
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+  b1
+* main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git merge b1
+Auto-merging demo.txt
+CONFLICT (content): Merge conflict in demo.txt
+Automatic merge failed; fix conflicts and then commit the result.
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git branch
+  b1
+* main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git stauts
+git: 'stauts' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+        modified:   demo.txt
+
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git add .
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git commit -m "merge reslove"
+[main 4c66a17] merge reslove
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1> git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (9/9), 740 bytes | 123.00 KiB/s, done.
+Total 9 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/mannuchouhan2915/branch-switch.git
+   172fb87..4c66a17  main -> main
+PS C:\Users\DEEPU\OneDrive\Desktop\branch switch\f1>
